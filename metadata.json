@@ -1,0 +1,8 @@
+{
+  "name": "Alderbrook Health Journal",
+  "description": "Evidence-based medical essays, clinical research briefings, and patient health guides authored by the physicians of Alderbrook Medical Center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
